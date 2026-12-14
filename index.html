@@ -271,7 +271,7 @@ function showSlide(i){
   $('photo').src = p.src;
   $('cap').textContent = p.caption; $('cap').hidden = !p.caption;
   $('story').textContent = p.text; $('story').hidden = !p.text;
-  $('count').textContent = `♡ 우리의 추억 ${i+1}/${data.photos.length} ♡`;
+  $('count').textContent = `♡ 생축 ${i+1}/${data.photos.length} ♡`;
   $('prev').hidden = i === 0;
   $('fwd').textContent = i === data.photos.length-1 ? '편지 읽기 💌' : '다음 ♡';
   const s = $('slide'); s.classList.remove('flip'); void s.offsetWidth; s.classList.add('flip');
@@ -295,7 +295,7 @@ $('mute').onclick = () => {
 
 $('next').onclick = () => show('gift');
 $('box').onclick = () => {
-  $('bigText').textContent = (data.name ? data.name + '!\n' : '') + '생일 축하해 🥳';
+  $('bigText').textContent = (data.name ? data.name + '!\n' : '') + '생일 축하 불꽃놀이';
   $('bigText').style.whiteSpace = 'pre-line';
   document.body.classList.add('night');
   show('boom');
